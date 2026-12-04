@@ -3,6 +3,10 @@ title: Семейство продуктов Aspose.OCR
 additionalTitle: Ссылки на API Aspose
 description: Aspose.OCR — это компонент оптического распознавания символов (OCR), который позволяет разработчикам добавлять сканер текста или сканер распознавания текста в свои приложения .NET, Java или C++, используя простой набор классов.
 type: docs
+layout: family
+family: ocr
+family_translated: [net]
+family_english: ["net/aspose.ocr.ai", "net/aspose.ocr/imageprocessing", "net/aspose.ocr/ocroutput"]
 weight: 10
 url: /ru/
 ---

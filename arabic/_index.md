@@ -3,6 +3,10 @@ title: عائلة المنتج Aspose.OCR
 additionalTitle: مراجع Aspose API
 description: Aspose.OCR هو مكون التعرف الضوئي على الحروف (OCR) الذي يسمح للمطورين بإضافة ماسح نصي أو ماسح ضوئي ocr إلى تطبيقات .NET أو Java أو C ++ الخاصة بهم باستخدام مجموعة بسيطة من الفئات.
 type: docs
+layout: family
+family: ocr
+family_translated: [net]
+family_english: ["net/aspose.ocr.ai", "net/aspose.ocr/imageprocessing", "net/aspose.ocr/ocroutput"]
 weight: 10
 url: /ar/
 ---

@@ -3,6 +3,10 @@ title: Aspose.OCR 产品系列
 additionalTitle: Aspose API 参考
 description: Aspose.OCR 是一个光学字符识别 (OCR) 组件，它允许开发人员使用一组简单的类将文本扫描仪或 ocr 扫描仪添加到他们的 .NET、Java 或 C++ 应用程序中。
 type: docs
+layout: family
+family: ocr
+family_translated: [net]
+family_english: ["net/aspose.ocr.ai", "net/aspose.ocr/imageprocessing", "net/aspose.ocr/ocroutput"]
 weight: 10
 url: /zh/
 ---

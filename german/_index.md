@@ -3,6 +3,10 @@ title: Aspose.OCR-Produktfamilie
 additionalTitle: Aspose-API-Referenzen
 description: Aspose.OCR ist eine OCR-Komponente (Optical Character Recognition), mit der Entwickler ihren .NET-, Java- oder C++-Anwendungen mithilfe eines einfachen Satzes von Klassen Textscanner oder OCR-Scanner hinzufügen können.
 type: docs
+layout: family
+family: ocr
+family_translated: [net]
+family_english: ["net/aspose.ocr.ai", "net/aspose.ocr/imageprocessing", "net/aspose.ocr/ocroutput"]
 weight: 10
 url: /de/
 ---
