@@ -3,6 +3,10 @@ title: Οικογένεια προϊόντων Aspose.OCR
 additionalTitle: Aspose API References
 description: Το Aspose.OCR είναι ένα στοιχείο οπτικής αναγνώρισης χαρακτήρων (OCR) που επιτρέπει στους προγραμματιστές να προσθέτουν σαρωτή κειμένου ή σαρωτή ocr στις εφαρμογές τους .NET, Java ή C++ χρησιμοποιώντας ένα απλό σύνολο κλάσεων.
 type: docs
+layout: family
+family: ocr
+family_translated: [net]
+family_english: ["net/aspose.ocr.ai", "net/aspose.ocr/imageprocessing", "net/aspose.ocr/ocroutput"]
 weight: 10
 url: /el/
 ---

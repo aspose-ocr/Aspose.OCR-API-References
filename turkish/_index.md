@@ -3,6 +3,10 @@ title: Aspose.OCR Ürün Ailesi
 additionalTitle: Aspose API Referansları
 description: Aspose.OCR, geliştiricilerin basit bir sınıf seti kullanarak .NET, Java veya C++ uygulamalarına metin tarayıcı veya ocr tarayıcı eklemelerini sağlayan bir optik karakter tanıma (OCR) bileşenidir.
 type: docs
+layout: family
+family: ocr
+family_translated: [net]
+family_english: ["net/aspose.ocr.ai", "net/aspose.ocr/imageprocessing", "net/aspose.ocr/ocroutput"]
 weight: 10
 url: /tr/
 ---

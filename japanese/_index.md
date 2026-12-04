@@ -3,6 +3,10 @@ title: Aspose.OCR 製品ファミリ
 additionalTitle: Aspose API リファレンス
 description: Aspose.OCR は、開発者が単純なクラス セットを使用してテキスト スキャナまたは ocr スキャナを .NET、Java、または C++ アプリケーションに追加できるようにする光学式文字認識 (OCR) コンポーネントです。
 type: docs
+layout: family
+family: ocr
+family_translated: [net]
+family_english: ["net/aspose.ocr.ai", "net/aspose.ocr/imageprocessing", "net/aspose.ocr/ocroutput"]
 weight: 10
 url: /ja/
 ---

@@ -3,6 +3,10 @@ title: Aspose.OCR उत्पाद परिवार
 additionalTitle: Aspose एपीआई संदर्भ
 description: Aspose.OCR एक ऑप्टिकल कैरेक्टर रिकग्निशन (OCR) घटक है जो डेवलपर्स को कक्षाओं के एक साधारण सेट का उपयोग करके अपने .NET, Java या C++ अनुप्रयोगों में टेक्स्ट स्कैनर या ओसीआर स्कैनर जोड़ने की अनुमति देता है।
 type: docs
+layout: family
+family: ocr
+family_translated: [net]
+family_english: ["net/aspose.ocr.ai", "net/aspose.ocr/imageprocessing", "net/aspose.ocr/ocroutput"]
 weight: 10
 url: /hi/
 ---

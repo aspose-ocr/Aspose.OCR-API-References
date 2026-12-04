@@ -3,6 +3,10 @@ title: Keluarga Produk Aspose.OCR
 additionalTitle: Aspose Referensi API
 description: Aspose.OCR adalah komponen pengenalan karakter optik (OCR) yang memungkinkan pengembang menambahkan pemindai teks atau pemindai ocr ke aplikasi .NET, Java, atau C++ mereka menggunakan serangkaian kelas sederhana.
 type: docs
+layout: family
+family: ocr
+family_translated: [net]
+family_english: ["net/aspose.ocr.ai", "net/aspose.ocr/imageprocessing", "net/aspose.ocr/ocroutput"]
 weight: 10
 url: /id/
 ---
